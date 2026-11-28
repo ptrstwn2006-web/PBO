@@ -1,0 +1,3 @@
+*.class
+**/oracleJdk-27/
+**/jdk/
