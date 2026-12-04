@@ -1,4 +1,4 @@
-package Pert1;
+package Pert01;
 
 public class LuasPersegiPanjang {
     

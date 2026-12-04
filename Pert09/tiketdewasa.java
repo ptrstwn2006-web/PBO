@@ -1,4 +1,4 @@
-package Pert9;
+package Pert09;
 
 public class tiketdewasa extends tiket { 
 

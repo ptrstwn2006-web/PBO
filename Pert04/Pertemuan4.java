@@ -1,4 +1,4 @@
-package Pert4;
+package Pert04;
 
 public class Pertemuan4 {
 

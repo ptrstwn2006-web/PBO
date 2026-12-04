@@ -1,4 +1,4 @@
-package Pert9;
+package Pert09;
 
 public class tiket {
     private String jenis;

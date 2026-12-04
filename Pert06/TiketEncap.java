@@ -1,4 +1,4 @@
-package Pert6;
+package Pert06;
 
 public class TiketEncap {
 

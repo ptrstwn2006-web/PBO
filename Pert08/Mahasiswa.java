@@ -1,4 +1,4 @@
-package Pert8;
+package Pert08;
 public class Mahasiswa {
     private final String nim;
     private final String nama;

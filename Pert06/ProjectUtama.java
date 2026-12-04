@@ -1,4 +1,4 @@
-package Pert6;
+package Pert06;
 import java.util.Scanner;
 
 public class ProjectUtama {

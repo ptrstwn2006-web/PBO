@@ -1,4 +1,4 @@
-package Pert5;
+package Pert05;
 
 import java.util.Scanner;
 

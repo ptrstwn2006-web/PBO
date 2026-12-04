@@ -1,4 +1,4 @@
-package Pert2;
+package Pert02;
 
 public class Balok {
      public static void main(String[] args) {
