@@ -1,4 +1,4 @@
-package Pert5 {
+package Pert5;
 
 import java.util.Scanner;
 
@@ -81,5 +81,4 @@ public class Pertemuan5 {
 class Tiket {
     String jenis;
     int harga;
-}
 }

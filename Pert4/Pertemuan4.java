@@ -1,4 +1,4 @@
-package Pert4 {
+package Pert4;
 
 public class Pertemuan4 {
 
@@ -40,5 +40,4 @@ public class Pertemuan4 {
 class Tiket {
     String jenis;
     int harga;
-}
 }

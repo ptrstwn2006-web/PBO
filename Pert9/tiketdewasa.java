@@ -1,5 +1,8 @@
 package Pert9;
 
-public class tiketdewasa {
-    
+public class tiketdewasa extends tiket { 
+
+    public tiketdewasa() {  
+        super("Dewasa", 30000);
+    }
 }

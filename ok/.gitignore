@@ -1,0 +1,6 @@
+#Java
+*.class
+
+#JDK
+oracleJdk-27/
+jdk/
