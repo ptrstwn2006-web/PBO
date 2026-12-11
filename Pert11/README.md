@@ -37,13 +37,3 @@ Contoh pengujian menggunakan saldo 50000 dan penarikan 100000, sehingga muncul p
 Program meminta dua bilangan bulat, lalu menghitung pembagiannya. Multi-catch digunakan untuk menangani `InputMismatchException` dan `ArithmeticException`. Jika input bukan angka, input yang salah dibuang dan program meminta ulang. Jika pembagi bernilai 0, program juga meminta input ulang.
 
 Blok finally selalu mencetak `--- Proses pengecekan selesai ---` pada setiap percobaan, baik berhasil maupun terjadi exception.
-
-## Cara Menjalankan
-Pastikan Java sudah terpasang. Buka terminal pada folder ini, lalu jalankan salah satu contoh berikut:
-
-```bash
-javac Soal1.java
-java Soal1
-```
-
-Ganti `Soal1` dengan `Soal2`, `Soal3`, `Soal4`, atau `Soal5` untuk menjalankan soal lainnya.
